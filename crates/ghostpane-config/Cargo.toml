@@ -1,0 +1,11 @@
+[package]
+name = "ghostpane-config"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+nexus-glass = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
